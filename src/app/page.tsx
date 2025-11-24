@@ -9,268 +9,343 @@ export default function Home() {
   return (
     <SlideContainer>
       {/* Slide 1: Cover */}
-      <Slide title="Presentation Title" subtitle="Your subtitle goes here">
+      <Slide title="NVIDIA Corporation" subtitle="Powering the AI Revolution">
         <div className="flex flex-col items-center gap-8 text-center">
           <p className="text-3xl font-semibold text-zinc-800 dark:text-zinc-200">
-            Main Message
+            NVIDIA Stock Performance & Analysis
           </p>
           <p className="text-2xl text-zinc-600 dark:text-zinc-400">
-            Supporting tagline or description
+            A Leader in GPU Technology & AI Computing
           </p>
-          <p className="mt-8 text-xl text-blue-600 dark:text-blue-400">
-            yourwebsite.com
+          <p className="mt-8 text-xl text-green-600 dark:text-green-400">
+            Ticker: NVDA
           </p>
         </div>
       </Slide>
 
-      {/* Slide 2: Feature Cards */}
-      <Slide title="Feature Cards" subtitle="5 color variants available">
+      {/* Slide 2: Company Overview */}
+      <Slide title="Company Overview" subtitle="Building the Future of Computing">
         <div className="flex flex-col gap-6">
-          <p className="text-xl text-zinc-700 dark:text-zinc-300">
-            Use FeatureCard component for highlighting key features with colored
-            left borders.
-          </p>
-          <div className="grid grid-cols-2 gap-4 lg:grid-cols-3">
-            <FeatureCard
-              color="blue"
-              title="Blue Feature"
-              description="Description text for this feature"
-            />
+          <div className="grid grid-cols-2 gap-6">
+            <div className="rounded-lg border border-zinc-200 p-6 dark:border-zinc-800">
+              <h4 className="mb-3 text-xl font-semibold text-black dark:text-white">
+                Founded
+              </h4>
+              <p className="text-2xl font-bold text-green-600 dark:text-green-400">
+                1993
+              </p>
+              <p className="text-zinc-600 dark:text-zinc-400">
+                Co-founded by Jensen Huang, Chris Malachowsky, and Curtis Priem
+              </p>
+            </div>
+            <div className="rounded-lg border border-zinc-200 p-6 dark:border-zinc-800">
+              <h4 className="mb-3 text-xl font-semibold text-black dark:text-white">
+                Headquarters
+              </h4>
+              <p className="text-xl font-bold text-green-600 dark:text-green-400">
+                Santa Clara, California
+              </p>
+              <p className="text-zinc-600 dark:text-zinc-400">
+                Silicon Valley, USA
+              </p>
+            </div>
+          </div>
+          <HighlightBox variant="gradient-blue">
+            <p className="text-xl font-semibold">
+              NVIDIA is a leader in GPU technology, deep learning, and AI computing
+            </p>
+          </HighlightBox>
+        </div>
+      </Slide>
+
+      {/* Slide 3: Key Business Segments */}
+      <Slide title="Business Segments" subtitle="Diversified Revenue Streams">
+        <div className="flex flex-col gap-6">
+          <div className="grid grid-cols-3 gap-4">
             <FeatureCard
               color="green"
-              title="Green Feature"
-              description="Description text for this feature"
+              title="Data Centers"
+              description="AI and cloud computing infrastructure"
+            />
+            <FeatureCard
+              color="blue"
+              title="Gaming"
+              description="GeForce GPU graphics cards"
             />
             <FeatureCard
               color="purple"
-              title="Purple Feature"
-              description="Description text for this feature"
+              title="Professional Visualization"
+              description="RTX enterprise GPUs"
             />
+          </div>
+          <div className="grid grid-cols-2 gap-4">
             <FeatureCard
               color="orange"
-              title="Orange Feature"
-              description="Description text for this feature"
+              title="Automotive"
+              description="DRIVE AI autonomous vehicles"
             />
             <FeatureCard
               color="red"
-              title="Red Feature"
-              description="Description text for this feature"
+              title="Edge AI"
+              description="Jetson edge computing platforms"
             />
           </div>
         </div>
       </Slide>
 
-      {/* Slide 3: Phase Cards */}
-      <Slide title="Phase Cards" subtitle="Timeline-based cards">
+      {/* Slide 4: Financial Performance */}
+      <Slide title="Financial Highlights" subtitle="Strong Growth Trajectory">
         <div className="flex flex-col gap-6">
-          <p className="text-xl text-zinc-700 dark:text-zinc-300">
-            Use PhaseCard component for roadmaps, timelines, or phased plans.
-          </p>
-          <PhaseCard
-            color="blue"
-            title="Phase 1: Title"
-            timeline="Q1 2025"
-            description="Description of this phase and what it includes"
-          />
+          <div className="grid grid-cols-3 gap-4">
+            <StatCard
+              label="Market Cap"
+              value="$3.1T+"
+              subtitle="As of 2024"
+              variant="gradient"
+            />
+            <StatCard
+              label="Revenue"
+              value="$60B+"
+              subtitle="FY 2024"
+              variant="gradient"
+            />
+            <StatCard
+              label="Data Center"
+              value="87%"
+              subtitle="Revenue mix"
+              variant="gradient"
+            />
+          </div>
+          <div className="rounded-lg bg-gradient-to-r from-green-500 to-emerald-500 p-8 text-center text-white">
+            <div className="mb-2 text-4xl font-bold">2,000%+ YoY Growth</div>
+            <p className="text-xl">In AI-related segments over past 3 years</p>
+          </div>
+        </div>
+      </Slide>
+
+      {/* Slide 5: Growth Drivers */}
+      <Slide title="Growth Drivers" subtitle="Why NVIDIA is Leading">
+        <div className="flex flex-col gap-6">
           <PhaseCard
             color="green"
-            title="Phase 2: Title"
-            timeline="Q2 2025"
-            description="Description of this phase and what it includes"
+            title="GPU Dominance"
+            timeline="Current"
+            description="NVIDIA controls ~90% of the AI accelerator market with superior performance and ecosystem"
+          />
+          <PhaseCard
+            color="blue"
+            title="AI Revolution"
+            timeline="Accelerating"
+            description="Explosive demand for AI chips from enterprises, cloud providers, and governments"
           />
           <PhaseCard
             color="purple"
-            title="Phase 3: Title"
-            timeline="Q3 2025"
-            description="Description of this phase and what it includes"
+            title="CUDA Ecosystem"
+            timeline="Entrenched"
+            description="Massive software moat with developers locked into CUDA ecosystem"
           />
         </div>
       </Slide>
 
-      {/* Slide 4: Highlight Boxes */}
-      <Slide title="Highlight Boxes" subtitle="3 variants for emphasis">
+      {/* Slide 6: Products & Innovation */}
+      <Slide title="Flagship Products" subtitle="Leading-Edge Technology">
         <div className="flex flex-col gap-6">
-          <p className="text-xl text-zinc-700 dark:text-zinc-300">
-            Use HighlightBox component to emphasize important content.
-          </p>
-          <HighlightBox variant="gradient-blue">
-            <p className="text-xl font-semibold">
-              Gradient Blue: Great for key insights or important announcements
-            </p>
-          </HighlightBox>
-          <HighlightBox variant="gradient-purple">
-            <p className="text-xl font-semibold">
-              Gradient Purple: Perfect for vision statements or quotes
-            </p>
-          </HighlightBox>
-          <HighlightBox variant="gray">
-            <h4 className="mb-2 text-xl font-semibold text-zinc-800 dark:text-zinc-200">
-              Gray Box
-            </h4>
-            <p className="text-zinc-600 dark:text-zinc-400">
-              Neutral background for supporting information or details
-            </p>
-          </HighlightBox>
-        </div>
-      </Slide>
-
-      {/* Slide 5: Stat Cards */}
-      <Slide title="Stat Cards" subtitle="3 variants for metrics">
-        <div className="flex flex-col gap-6">
-          <p className="text-xl text-zinc-700 dark:text-zinc-300">
-            Use StatCard component to display statistics and metrics.
-          </p>
-          <div className="grid grid-cols-3 gap-4">
-            <StatCard label="Default Style" value="Simple bordered card" />
-            <StatCard
-              label="Metrics"
-              value="1,234"
-              subtitle="Description text"
-              variant="gradient"
-            />
-            <StatCard label="Timeline" value="Coming soon" variant="dashed" />
-          </div>
-          <div className="grid grid-cols-3 gap-4">
-            <StatCard label="Users" value="10K+" />
-            <StatCard
-              label="Growth"
-              value="150%"
-              subtitle="Year over year"
-              variant="gradient"
-            />
-            <StatCard label="Next Release" value="v2.0" variant="dashed" />
-          </div>
-        </div>
-      </Slide>
-
-      {/* Slide 6: Comparison Layout */}
-      <Slide title="Comparison Layout" subtitle="Contrast two concepts">
-        <div className="flex flex-col gap-6">
-          <p className="text-xl text-zinc-700 dark:text-zinc-300">
-            Use contrasting colors to compare before/after or pros/cons.
-          </p>
           <div className="grid grid-cols-2 gap-6">
-            <div className="rounded-lg border-2 border-red-300 bg-red-50 p-6 dark:border-red-800 dark:bg-red-950">
-              <h4 className="mb-2 text-xl font-semibold text-red-900 dark:text-red-100">
-                Before / Problem
-              </h4>
-              <p className="text-red-700 dark:text-red-300">
-                Description of the problem or current state
-              </p>
-            </div>
             <div className="rounded-lg border-2 border-green-300 bg-green-50 p-6 dark:border-green-800 dark:bg-green-950">
               <h4 className="mb-2 text-xl font-semibold text-green-900 dark:text-green-100">
-                After / Solution
+                Blackwell GPUs
               </h4>
               <p className="text-green-700 dark:text-green-300">
-                Description of the solution or desired state
+                Latest generation with up to 240GB memory and superior efficiency
+              </p>
+            </div>
+            <div className="rounded-lg border-2 border-blue-300 bg-blue-50 p-6 dark:border-blue-800 dark:bg-blue-950">
+              <h4 className="mb-2 text-xl font-semibold text-blue-900 dark:text-blue-100">
+                CUDA Computing
+              </h4>
+              <p className="text-blue-700 dark:text-blue-300">
+                Parallel computing platform enabling AI model training and inference
+              </p>
+            </div>
+          </div>
+          <div className="grid grid-cols-2 gap-6">
+            <div className="rounded-lg border-2 border-purple-300 bg-purple-50 p-6 dark:border-purple-800 dark:bg-purple-950">
+              <h4 className="mb-2 text-xl font-semibold text-purple-900 dark:text-purple-100">
+                NVIDIA DGX
+              </h4>
+              <p className="text-purple-700 dark:text-purple-300">
+                AI supercomputers for enterprise deep learning workloads
+              </p>
+            </div>
+            <div className="rounded-lg border-2 border-orange-300 bg-orange-50 p-6 dark:border-orange-800 dark:bg-orange-950">
+              <h4 className="mb-2 text-xl font-semibold text-orange-900 dark:text-orange-100">
+                GeForce RTX
+              </h4>
+              <p className="text-orange-700 dark:text-orange-300">
+                Consumer gaming and professional graphics GPUs
               </p>
             </div>
           </div>
         </div>
       </Slide>
 
-      {/* Slide 7: Grid Layouts */}
-      <Slide title="Grid Layouts" subtitle="Various column configurations">
+      {/* Slide 7: Market Opportunity */}
+      <Slide title="Market Opportunity" subtitle="Massive Addressable Market">
         <div className="flex flex-col gap-6">
-          <p className="text-lg text-zinc-700 dark:text-zinc-300">
-            Use Tailwind grid classes for different layouts.
-          </p>
-          <div className="grid grid-cols-4 gap-3 text-center">
+          <div className="rounded-lg bg-gradient-to-r from-indigo-500 to-purple-500 p-8 text-center text-white">
+            <div className="mb-2 text-6xl font-bold">$1.7T</div>
+            <p className="text-2xl">Total Addressable Market by 2030</p>
+          </div>
+          <div className="grid grid-cols-3 gap-4 text-center">
             <div className="rounded-lg bg-blue-100 p-4 dark:bg-blue-900">
               <p className="font-semibold text-blue-900 dark:text-blue-100">
-                Item 1
+                Data Center: $800B+
               </p>
             </div>
             <div className="rounded-lg bg-green-100 p-4 dark:bg-green-900">
               <p className="font-semibold text-green-900 dark:text-green-100">
-                Item 2
+                Enterprise AI: $600B+
               </p>
             </div>
             <div className="rounded-lg bg-purple-100 p-4 dark:bg-purple-900">
               <p className="font-semibold text-purple-900 dark:text-purple-100">
-                Item 3
-              </p>
-            </div>
-            <div className="rounded-lg bg-pink-100 p-4 dark:bg-pink-900">
-              <p className="font-semibold text-pink-900 dark:text-pink-100">
-                Item 4
-              </p>
-            </div>
-          </div>
-          <div className="grid grid-cols-3 gap-4 text-center">
-            <div className="rounded-lg bg-zinc-200 p-4 dark:bg-zinc-800">
-              <p className="font-semibold text-zinc-700 dark:text-zinc-300">
-                Column 1
-              </p>
-            </div>
-            <div className="rounded-lg bg-zinc-300 p-4 dark:bg-zinc-700">
-              <p className="font-semibold text-zinc-800 dark:text-zinc-200">
-                Column 2
-              </p>
-            </div>
-            <div className="rounded-lg bg-zinc-400 p-4 dark:bg-zinc-600">
-              <p className="font-semibold text-zinc-900 dark:text-zinc-100">
-                Column 3
+                Autonomous Vehicles: $300B+
               </p>
             </div>
           </div>
         </div>
       </Slide>
 
-      {/* Slide 8: Big Number */}
-      <Slide title="Big Number" subtitle="Highlight key metrics">
+      {/* Slide 8: Competitive Position */}
+      <Slide title="Competitive Advantages" subtitle="Sustainable Edge">
         <div className="flex flex-col gap-6">
-          <div className="rounded-lg bg-gradient-to-r from-indigo-500 to-purple-500 p-8 text-center text-white">
-            <div className="mb-2 text-6xl font-bold">$XX.XM</div>
-            <p className="text-2xl">Key metric or market size</p>
-          </div>
+          <HighlightBox variant="gradient-blue">
+            <p className="text-lg font-semibold">
+              NVIDIA holds a dominant market position with unmatched performance, software ecosystem, and brand recognition in AI acceleration
+            </p>
+          </HighlightBox>
           <div className="grid grid-cols-2 gap-6">
             <div className="rounded-lg border border-zinc-200 p-6 dark:border-zinc-800">
-              <h4 className="mb-2 text-xl font-semibold text-black dark:text-white">
-                Category 1
+              <h4 className="mb-3 text-lg font-semibold text-black dark:text-white">
+                Strengths
               </h4>
-              <p className="text-zinc-600 dark:text-zinc-400">
-                Supporting details for this category
-              </p>
+              <ul className="space-y-2 text-zinc-600 dark:text-zinc-400">
+                <li>• Market leadership in AI GPUs</li>
+                <li>• Deep software ecosystem (CUDA)</li>
+                <li>• Strong partnerships with hyperscalers</li>
+                <li>• Innovation at scale</li>
+              </ul>
             </div>
             <div className="rounded-lg border border-zinc-200 p-6 dark:border-zinc-800">
-              <h4 className="mb-2 text-xl font-semibold text-black dark:text-white">
-                Category 2
+              <h4 className="mb-3 text-lg font-semibold text-black dark:text-white">
+                Risks
               </h4>
-              <p className="text-zinc-600 dark:text-zinc-400">
-                Supporting details for this category
-              </p>
+              <ul className="space-y-2 text-zinc-600 dark:text-zinc-400">
+                <li>• Competitive chip threats (AMD, Intel)</li>
+                <li>• Geopolitical export restrictions</li>
+                <li>• High valuation multiples</li>
+                <li>• Customer concentration</li>
+              </ul>
             </div>
           </div>
         </div>
       </Slide>
 
-      {/* Slide 9: Call to Action */}
-      <Slide title="Call to Action" subtitle="End with a strong message">
+      {/* Slide 9: Investment Thesis */}
+      <Slide title="Investment Thesis" subtitle="Why Investors Are Bullish on NVIDIA">
+        <div className="flex flex-col gap-6">
+          <FeatureCard
+            color="green"
+            title="AI Megatrend"
+            description="Positioned at the center of the AI revolution with essential infrastructure"
+          />
+          <FeatureCard
+            color="blue"
+            title="Secular Growth"
+            description="Long-term structural demand for AI chips across all industries"
+          />
+          <FeatureCard
+            color="purple"
+            title="Pricing Power"
+            description="Ability to command premium prices due to superior performance and no alternatives"
+          />
+          <FeatureCard
+            color="orange"
+            title="Multiple Expansion"
+            description="Potential for margin expansion and operating leverage as volumes scale"
+          />
+        </div>
+      </Slide>
+
+      {/* Slide 10: Valuation & Outlook */}
+      <Slide title="Valuation & Outlook" subtitle="Looking Ahead">
+        <div className="flex flex-col gap-6">
+          <div className="grid grid-cols-3 gap-4">
+            <StatCard
+              label="P/E Ratio"
+              value="50-65x"
+              subtitle="Premium justified by growth"
+            />
+            <StatCard
+              label="Revenue Growth"
+              value="35-40%"
+              subtitle="Projected CAGR"
+              variant="gradient"
+            />
+            <StatCard
+              label="Target Price"
+              value="Bullish"
+              subtitle="Analyst consensus"
+              variant="dashed"
+            />
+          </div>
+          <HighlightBox variant="gradient-purple">
+            <p className="text-lg font-semibold">
+              While valuations are elevated, NVIDIA's market position and growth drivers suggest continued upside potential for long-term investors
+            </p>
+          </HighlightBox>
+        </div>
+      </Slide>
+
+      {/* Slide 11: Key Takeaways */}
+      <Slide title="Key Takeaways" subtitle="Summary of NVIDIA's Story">
+        <div className="flex flex-col gap-4">
+          <div className="rounded-lg border-l-4 border-green-500 bg-green-50 p-4 dark:bg-green-950">
+            <p className="text-lg font-semibold text-green-900 dark:text-green-100">
+              NVIDIA is the dominant supplier of AI accelerators with a defensible market position
+            </p>
+          </div>
+          <div className="rounded-lg border-l-4 border-blue-500 bg-blue-50 p-4 dark:bg-blue-950">
+            <p className="text-lg font-semibold text-blue-900 dark:text-blue-100">
+              Positioned to benefit from the massive AI revolution and digital transformation
+            </p>
+          </div>
+          <div className="rounded-lg border-l-4 border-purple-500 bg-purple-50 p-4 dark:bg-purple-950">
+            <p className="text-lg font-semibold text-purple-900 dark:text-purple-100">
+              Strong financial performance with significant growth runway ahead
+            </p>
+          </div>
+          <div className="rounded-lg border-l-4 border-orange-500 bg-orange-50 p-4 dark:bg-orange-950">
+            <p className="text-lg font-semibold text-orange-900 dark:text-orange-100">
+              Key risks include competition, geopolitics, and valuation levels
+            </p>
+          </div>
+        </div>
+      </Slide>
+
+      {/* Slide 12: Conclusion */}
+      <Slide title="Conclusion" subtitle="NVIDIA: A Stock Worth Watching">
         <div className="flex flex-col gap-8">
           <div className="rounded-lg bg-gradient-to-r from-green-500 to-emerald-500 p-8 text-center text-white">
-            <p className="mb-2 text-2xl">Your Ask</p>
-            <div className="text-5xl font-bold">Main CTA</div>
-            <p className="mt-2 text-xl">Supporting context</p>
+            <p className="mb-2 text-2xl">The Future of Computing</p>
+            <div className="text-5xl font-bold">NVIDIA's Leadership</div>
+            <p className="mt-2 text-xl">Powering the AI Era</p>
           </div>
-          <div className="flex flex-col gap-4">
-            <div className="rounded-lg border-l-4 border-blue-500 bg-blue-50 p-4 dark:bg-blue-950">
-              <p className="text-lg font-semibold text-blue-900 dark:text-blue-100">
-                Action item 1
-              </p>
-            </div>
-            <div className="rounded-lg border-l-4 border-green-500 bg-green-50 p-4 dark:bg-green-950">
-              <p className="text-lg font-semibold text-green-900 dark:text-green-100">
-                Action item 2
-              </p>
-            </div>
-            <div className="rounded-lg border-l-4 border-purple-500 bg-purple-50 p-4 dark:bg-purple-950">
-              <p className="text-lg font-semibold text-purple-900 dark:text-purple-100">
-                Action item 3
-              </p>
-            </div>
-          </div>
+          <HighlightBox variant="gray">
+            <p className="text-lg">
+              As artificial intelligence reshapes industries and computing architecture, NVIDIA remains the essential infrastructure company enabling this transformation. Whether viewed as a momentum trade or a structural growth story, NVIDIA deserves a place in understanding modern technology and markets.
+            </p>
+          </HighlightBox>
         </div>
       </Slide>
     </SlideContainer>
